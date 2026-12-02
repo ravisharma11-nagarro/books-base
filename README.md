@@ -25,8 +25,8 @@ A Turborepo monorepo managed with **npm workspaces**, containing an Express back
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
-cd <your-repo-folder>
+git clone [<your-repository-url>](https://github.com/ravisharma11-nagarro/books-base.git)
+cd [<your-repo-folder>](https://github.com/ravisharma11-nagarro/books-base.git)
 ```
 
 ### 2. Install Dependencies
@@ -65,8 +65,8 @@ npm run dev
 ```
 
 Once running, access each service at:
-* **Web App:** `http://localhost:3000`
-* **Docs App:** `http://localhost:3001`
+* **Docs App:** `http://localhost:3000`
+* **Web App:** `http://localhost:3001`
 * **Books API:** `http://localhost:5000`
 
 ### Run Individual Workspaces
