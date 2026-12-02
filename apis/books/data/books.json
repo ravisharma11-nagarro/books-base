@@ -1,0 +1,115 @@
+[
+  {
+    "id": "1",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "description": "A novel set in the Jazz Age that explores themes of wealth, love, and the American Dream.",
+    "date": 1925
+  },
+  {
+    "id": "2",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "description": "A novel that addresses serious issues such as racial inequality and moral growth in the Deep South.",
+    "date": 1960
+  },
+  {
+    "id": "3",
+    "title": "1984",
+    "author": "George Orwell",
+    "description": "A dystopian novel that explores themes of totalitarianism, surveillance, and individual freedom.",
+    "date": 1949
+  },
+  {
+    "id": "4",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "description": "A classic novel that explores themes of love, social class, and the expectations of women in early 19th-century England.",
+    "date": 1813
+  },
+  {
+    "id": "5",
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "description": "A novel that follows the experiences of a disillusioned teenager, exploring themes of identity, alienation, and the challenges of adolescence.",
+    "date": 1951
+  },
+  {
+    "id": "6",
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "description": "A fantasy novel that follows the adventures of Bilbo Baggins, a hobbit who embarks on a quest to reclaim a treasure from the dragon Smaug.",
+    "date": 1937
+  },
+  {
+    "id": "7",
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "description": "A dystopian novel that explores themes of censorship, the power of knowledge, and the consequences of a society that suppresses intellectual freedom.",
+    "date": 1953
+  },
+  {
+    "id": "8",
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "description": "A novel that tells the story of Captain Ahab's obsessive quest to hunt the white whale, Moby Dick, exploring themes of revenge, fate, and the human condition.",
+    "date": 1851
+  },
+  {
+    "id": "9",
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "description": "A historical novel that chronicles the lives of several aristocratic families during the Napoleonic Wars, exploring themes of love, war, and the human experience.",
+    "date": 1869
+  },
+  {
+    "id": "10",
+    "title": "The Odyssey",
+    "author": "Homer",
+    "description": "An epic poem that follows the adventures of Odysseus as he attempts to return home after the Trojan War, exploring themes of heroism, loyalty, and the human struggle against fate.",
+    "date": -800
+  },
+  {
+    "id": "11",
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "description": "A philosophical novel that explores themes of morality, faith, and the nature of human existence through the lives of the Karamazov family.",
+    "date": 1880
+  },
+  {
+    "id": "12",
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "description": "A psychological novel that delves into the mind of a young man who commits a murder, exploring themes of guilt, redemption, and the consequences of one's actions.",
+    "date": 1866
+  },
+  {
+    "id": "13",
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "description": "A dystopian novel that explores themes of social control, technological advancement, and the loss of individuality in a future society.",
+    "date": 1932
+  },
+  {
+    "id": "14",
+    "title": "The Lord of the Rings",
+    "author": "J.R.R. Tolkien",
+    "description": "A high fantasy novel that follows the journey of Frodo Baggins as he attempts to destroy the One Ring.",
+    "date": 1954
+  },
+  {
+    "id": "15",
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "description": "A novel that follows the story of Jane Eyre, an orphaned girl who becomes a governess and falls in love with her employer, Mr. Rochester.",
+    "date": 1847
+  },
+  {
+    "id": "1c4c2c61-f62b-4d95-8a67-2f5a5e98f082",
+    "title": "wdfgsdfg sdfgs",
+    "author": "sdfg sdfg",
+    "status": "read",
+    "description": "sdfg sdfgsdf gsdfg",
+    "date": 1796207255720
+  }
+]
