@@ -51,7 +51,7 @@ Create `.env` files in each workspace as needed before starting the servers:
   ```
 * **`apps/docs/.env.local`**
   ```env
-  NEXT_PUBLIC_API_URL=http://localhost:4000
+  NEXT_PUBLIC_API_URL=http://localhost:5000
   ```
 
 ## Running the Applications
