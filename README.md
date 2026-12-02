@@ -1,59 +1,107 @@
-# Turborepo Tailwind CSS starter
+# Monorepo (Express Books API + Next.js Apps)
 
-This Turborepo starter is maintained by the Turborepo core team.
+A Turborepo monorepo managed with **npm workspaces**, containing an Express backend API and two Next.js frontend applications.
 
-## Using this example
+## Project Structure
 
-Use Node.js 26.13.0 or newer and pnpm 12.16.1.
-
-Create a new repository with this example:
-
-```sh
-npx create-turbo@latest -e with-tailwind
+```text
+├── apis/
+│   └── books/          # Express API service (Port 4000)
+├── apps/
+│   ├── web/            # Primary Next.js web application (Port 3000)
+│   └── docs/           # Next.js documentation site (Port 3001)
+├── packages/           # Shared UI, ESLint, and TypeScript configs
+├── package.json        # Root npm workspace configuration
+└── turbo.json          # Turborepo pipeline & task configuration
 ```
 
-From the generated repository (or this example's directory), install dependencies and start both apps:
+## Prerequisites
 
-```sh
+* **Node.js** (v18 or higher recommended)
+* **npm** (v9 or higher)
+
+## Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone <your-repository-url>
+cd <your-repo-folder>
+```
+
+### 2. Install Dependencies
+
+Run the install command from the **root directory** to install dependencies and link all workspaces (`apis/*`, `apps/*`, and `packages/*`):
+
+```bash
 npm install
-npm dev
 ```
 
-Open `docs` at [http://localhost:3000](http://localhost:3000) and `web` at [http://localhost:3001](http://localhost:3001).
+### 3. Configure Environment Variables
 
-Run `npm build`, `npm lint`, and `npm check-types` from the repository root to build, lint, and type-check all packages.
+Create `.env` files in each workspace as needed before starting the servers:
 
-## What's inside?
+* **`apis/books/.env`**
+  ```env
+  PORT=5000
+  ```
+* **`apps/web/.env.local`**
+  ```env
+  NEXT_PUBLIC_API_URL=http://localhost:5000
+  ```
+* **`apps/docs/.env.local`**
+  ```env
+  NEXT_PUBLIC_API_URL=http://localhost:4000
+  ```
 
-This Turborepo includes the following packages/apps:
+## Running the Applications
 
-### Apps and Packages
+All commands should be run from the **root directory**.
 
-- `docs`: a [Next.js](https://nextjs.org/) app with [Tailwind CSS](https://tailwindcss.com/)
-- `web`: another [Next.js](https://nextjs.org/) app with [Tailwind CSS](https://tailwindcss.com/)
-- `ui`: a compiled React component library with [Tailwind CSS](https://tailwindcss.com/) shared by both `web` and `docs` applications
-- `@repo/tailwind-config`: shared Tailwind CSS theme and PostCSS configuration
-- `@repo/eslint-config`: `eslint` flat configurations (includes `@next/eslint-plugin-next` and `eslint-config-prettier`)
-- `@repo/typescript-config`: `tsconfig.json`s used throughout the monorepo
+### Run All Apps Simultaneously
 
-Each package/app is 100% [TypeScript](https://www.typescriptlang.org/).
+```bash
+npm run dev
+```
 
-### Building packages/ui
+Once running, access each service at:
+* **Web App:** `http://localhost:3000`
+* **Docs App:** `http://localhost:3001`
+* **Books API:** `http://localhost:5000`
 
-The `ui` package compiles its components and type declarations with TypeScript and its styles with the Tailwind CSS CLI into `dist`. Both Next.js apps consume these built exports. Turborepo runs `build:components` and `build:styles` before building dependent apps, and builds the shared package before starting their development servers. The `ui` development tasks then watch for component and style changes.
+### Run Individual Workspaces
 
-- Share one theme from `packages/tailwind-config/shared-styles.css` across apps and packages.
-- Keep component compilation independent of the consuming framework.
-- Avoid class-name collisions by using Tailwind CSS v4's `ui:` prefix via `@import "tailwindcss" prefix(ui);` in [packages/ui/src/styles.css](packages/ui/src/styles.css).
-- Maintain clear package export boundaries.
+Use Turborepo's `--filter` flag to run specific apps:
 
-Another option is to consume `packages/ui` directly from source without building. Tailwind CSS v4 automatically detects class names in your source files, but it does not scan other packages in `node_modules`. If you use this option, update the package exports to point to source, configure Next.js to transpile `@repo/ui`, and add [`@source` directives](https://tailwindcss.com/docs/functions-and-directives#source-directive) to your apps' CSS entry points. Keep a prefixed CSS entry point for the `ui:` classes, or remove the prefixes when letting the apps generate those styles.
+```bash
+# Run only the Express Books API
+npx turbo run dev --filter=books
 
-### Utilities
+# Run only the Next.js Web app
+npx turbo run dev --filter=web
 
-This Turborepo has some additional tools already set up for you:
+# Run only the Next.js Docs app
+npx turbo run dev --filter=docs
+```
 
-- [Tailwind CSS](https://tailwindcss.com/) for styles
-- [TypeScript](https://www.typescriptlang.org/) for static type checking
-- [ESLint](https://eslint.org/) for code linting
-- [Prettier](https://prettier.io) for code formatting
+## Useful Workspace Commands
+
+### Add a Package to a Specific Workspace
+
+```bash
+# Add a dependency to the Express API
+npm install <package-name> --workspace=books
+
+# Add a dependency to the Web app
+npm install <package-name> --workspace=web
+```
+
+### Build & Lint
+
+```bash
+# Build all apps and packages
+npm run build
+
+# Lint all apps and packages
+npm run lint
+```
