@@ -25,8 +25,8 @@ A Turborepo monorepo managed with **npm workspaces**, containing an Express back
 ### 1. Clone the Repository
 
 ```bash
-git clone [<your-repository-url>](https://github.com/ravisharma11-nagarro/books-base.git)
-cd [<your-repo-folder>](https://github.com/ravisharma11-nagarro/books-base.git)
+git clone [<repository-url>](https://github.com/ravisharma11-nagarro/books-base.git)
+cd [<repo-folder>](https://github.com/ravisharma11-nagarro/books-base.git)
 ```
 
 ### 2. Install Dependencies
